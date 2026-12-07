@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "task": "Improve the welcome banner text",
+  "task_source": "text",
+  "allowed_paths": [
+    "src/ui/**"
+  ],
+  "base_commit": "71928fb9a398b5d3057d14d60435139b8b924ae0",
+  "created_at": "2026-12-07T23:04:46.717516+00:00",
+  "contract_id": "c207ec9ad913",
+  "approved_by": null,
+  "expires_at": "2026-12-14T23:04:46.717881+00:00",
+  "repo": "manumarri-sudo/notari-signed-pr-demo"
+}
